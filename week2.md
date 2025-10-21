@@ -60,7 +60,7 @@ Each group is assigned or selects one dashboard:
 | 2 | COVID-19 Mobility Report | Google |
 | 3 | World Bank Data Dashboard | World Bank |
 | 4 | Gapminder — Income vs Life Expectancy | Gapminder |
-| 5 | NYC Budget Dashboard (Public Tableau) | Tableau Public |
+| 5 | UN Data – Sustainable Development Goals Dashboard | UN |
 
 *Alternative options:* Kaggle or Power BI public dashboards if groups prefer.
 
@@ -140,16 +140,15 @@ Short whole-class discussion:
 
 ## Reference Dashboards
 
-### Good UX Practice Examples
+### UX Practice Examples
 - [Our World in Data — CO₂ and Greenhouse Gas Emissions](https://ourworldindata.org/co2-and-greenhouse-gas-emissions)
 - [Google COVID-19 Mobility Reports](https://www.google.com/covid19/mobility/)
 - [World Bank Data Dashboard](https://datatopics.worldbank.org/world-development-indicators/)
 - [Gapminder Tools](https://www.gapminder.org/tools/#$state$time$value=2020)
+- [UN Data – Sustainable Development Goals Dashboard](https://unstats.un.org/sdgs/dataportal)
 
-### Dashboards with Improvement Potential
-- [NYC Budget Dashboard](https://public.tableau.com/views/NYCBudgetDashboard/Overview)
+### Some more Dashboards
 - [Kaggle — Public COVID-19 Visualizations](https://www.kaggle.com/datasets)
-- [Power BI Data Stories Gallery](https://community.powerbi.com/t5/Data-Stories-Gallery)
 - [Public Tableau Gallery](https://public.tableau.com/app/discover)
 
 ---
